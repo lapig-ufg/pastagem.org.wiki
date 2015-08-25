@@ -7,6 +7,7 @@
 
 * Long Description:
  * Autoria: -------------
+ * Coautoria: (apenas p/integrantes do LAPIG, caso contrário, inserir "et al" em Autoria)
  * Ano: -----------
  * Evento: -----------
  * Fonte: -----------
@@ -19,6 +20,7 @@
 
 * Long Description:
  * Autoria: -------------
+ * Coautoria: (apenas p/integrantes do LAPIG, caso contrário, inserir "et al" em Autoria)
  * Ano: -----------
  * Abstract: -----------
  * Fonte: -----------
@@ -35,6 +37,7 @@
  * Autoria: -------------
  * Ano: -----------
  * Orientador: ----------
+ * Coorientador: (apenas p/integrantes do LAPIG)
  * Tipo: -----------
  * Fonte: -----------
 
