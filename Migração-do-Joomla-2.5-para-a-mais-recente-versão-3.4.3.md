@@ -5,6 +5,7 @@
 
 ## Atualização:
 * A versão que estávamos era a 2.5.11, foi necessário ter a última versão: 2.5.28, antes mesmo de atualizar para versão 3.x.
+* Após ter a última versão 2.5.x o Joomla traz o pacote para fazer o Update na tela principal.
 
 ## Configuração:
 A migração que seria simples acabou tomando mais tempo que imaginamos, foi preciso alterar muita coisa manualmente, como:
@@ -12,7 +13,9 @@ A migração que seria simples acabou tomando mais tempo que imaginamos, foi pre
 **-Banco de Dados**
    * Atualizar as tabelas novas do banco de dados (UPDATE);
    * Inserir informações na tabela nova com a tabela antiga (INSERT);
-
+      **j25_jdownloads_cats** atualizada para **j25_jdownloads_categories**;
+      **j25_jdownloads_files** atualizada para **j25_jdownloads_files**;
+ 
 Exemplo:
 ``/* Categoria Periódicos*/`
 `INSERT INTO pastagem2_db.j25_jdownloads_files (`file_title`, `file_alias`, `description`, `description_long`, `file_pic`, `thumbnail`, `thumbnail2`, `thumbnail3`, `price`, `release`, `file_language`, `system`, `license`, `url_license`, `license_agree`, `size`, `date_added`, `file_date`, `publish_from`, `publish_to`, `use_timeframe`, `url_download`, `extern_file`, `extern_site`, `mirror_1`, `mirror_2`, `extern_site_mirror_1`, `extern_site_mirror_2`, `url_home`, `author`, `url_author`, `created_by`, `created_id`, `created_mail`, `modified_by`, `modified_id`, `modified_date`, `submitted_by`, `set_aup_points`, `downloads`, `metakey`, `metadesc`, `update_active`, `custom_field_1`, `custom_field_2`, `custom_field_3`, `custom_field_4`, `custom_field_5`, `custom_field_6`, `custom_field_7`, `custom_field_8`, `custom_field_9`, `custom_field_10`, `custom_field_11`, `custom_field_12`, `custom_field_13`, `custom_field_14`, `access`, `language`, `ordering`, `published`, `checked_out`, `checked_out_time`, `cat_id`) SELECT `file_title`, `file_alias`, `description`, `description_long`, `file_pic`, `thumbnail`, `thumbnail2`, `thumbnail3`, `price`, `release`, `language`, `system`, `license`, `url_license`, `license_agree`, `size`, `date_added`, `file_date`, `publish_from`, `publish_to`, `use_timeframe`, `url_download`, `extern_file`, `extern_site`, `mirror_1`, `mirror_2`, `extern_site_mirror_1`, `extern_site_mirror_2`, `url_home`, `author`, `url_author`, `created_by`, `created_id`, `created_mail`, `modified_by`, `modified_id`, `modified_date`, `submitted_by`, `set_aup_points`, `downloads`, `metakey`, `metadesc`, `update_active`, `custom_field_1`, `custom_field_2`, `custom_field_3`, `custom_field_4`, `custom_field_5`, `custom_field_6`, `custom_field_7`, `custom_field_8`, `custom_field_9`, `custom_field_10`, `custom_field_11`, `custom_field_12`, `custom_field_13`, `custom_field_14`, 1, `jlanguage`, `ordering`, `published`, `checked_out`, `checked_out_time`, 9 FROM pastagem2_db.cp_j25_jdownloads_files  WHERE cat_id=29;``
