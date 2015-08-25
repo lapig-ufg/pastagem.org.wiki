@@ -26,12 +26,14 @@ Foi preciso alterar alguns arquivos, devido a algumas alterações no template. 
 * index.php
 
 **-Extensões:**
-A extensão Jdownloads foi a mais complexa, foi preciso instalar e desinstalar várias vezes, até que tudo fosse feito do zero, aproveitando o Backup das tabelas realizado antes da migração. Outras extensões foram instaladas exclusivamente nessa nova versão, são elas:
-
-* [TLP Team](http://extensions.joomla.org/browse/new/extension/vertical-markets/thematic-directory/tlp-team-component) Componente e Módulo;
-* [JUX Timeline](http://extensions.joomla.org/browse/new/extension/news-display/tables-a-lists/jux-timeline) Módulo;
-* [Techlineinfo Responsive Social Share](http://extensions.joomla.org/extensions/extension/social-web/techlineinfo-responsive-social-share) Plugin.
+A extensão [Jdownloads](http://extensions.joomla.org/extensions/extension/directory-a-documentation/downloads/jdownloads) precisou ser completamente desinstalada e instalada novamente, devido a versão antiga não ter atualizado automaticamente.
 
 -Extensões já existentes que não precisaram ser modificadas:
 * [Latest News Enhanced Extended](http://extensions.joomla.org/profile/extension/news-display/articles-display/latest-news-enhanced-extended) Módulo para organização das Notícias;
 * [Dj-Menu](http://extensions.joomla.org/extension/dj-menu) Módulo para organização do Menu.
+
+Outras extensões foram instaladas exclusivamente nessa nova versão, são elas:
+
+* [TLP Team](http://extensions.joomla.org/browse/new/extension/vertical-markets/thematic-directory/tlp-team-component) Componente e Módulo;
+* [JUX Timeline](http://extensions.joomla.org/browse/new/extension/news-display/tables-a-lists/jux-timeline) Módulo;
+* [Techlineinfo Responsive Social Share](http://extensions.joomla.org/extensions/extension/social-web/techlineinfo-responsive-social-share) Plugin.
