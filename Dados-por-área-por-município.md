@@ -2,7 +2,7 @@
 Obs. : Usado como exemplo dado de desmatamento 
 
 * **Etapa 1** - Recortar os polígonos de desmatamento (dado original) com base no limite municipal;
- * Usar ferramenta "Cortar" (Vetor - Geoprocessamento - Corta). Definir como camada de entrada o limite municipal.
+ * Usar ferramenta "Cortar" (Vetor - Geoprocessamento - Cortar). Definir como camada de entrada o limite municipal.
 
 * **Etapa 2** - Calcular área de desmatamento (Km²);
  * Passo 1 - separar os polígonos de desmatamento dentro de cada município, utilizando a ferramenta "Multiparte para partes simples", (Vetor - Geometrias). 
