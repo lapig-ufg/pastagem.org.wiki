@@ -1,1 +1,0 @@
-h2. Facilitar o acesso, análise e interpretação de informações geográficas relacionadas á atividade agropecuária brasileira.
