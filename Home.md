@@ -5,4 +5,3 @@ Welcome to the pastagem.org wiki!
 * [Extesions Joomla in Pastagem.org](Extesions Joomla in Pastagem.org)
 * [Template-Bases-Documentais](Template-Bases-Documentais)
 * [Missão](Missão)
-* [Ferramenta de Impressão de Mapas](Ferramenta de Impressão de Mapas)
