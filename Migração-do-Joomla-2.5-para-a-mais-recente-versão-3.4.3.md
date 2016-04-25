@@ -4,6 +4,7 @@
 * Para atualizar o Joomla 2.5 para a versão 3.x, foi necessário seguir todo o [passo á passo](https://docs.joomla.org/Joomla_2.5_to_3.x_Step_by_Step_Migration/pt-br) estipulado pela documentação Joomla.
 
 ## Atualização:
+* Desabilitar todas as extensões que tiverem "autor", com exceção do autor "Joomla Project".
 * A versão que estávamos era a 2.5.11, foi necessário ter a última versão: 2.5.28, antes mesmo de atualizar para versão 3.x.
 * Após ter a última versão 2.5.x o Joomla traz o pacote para fazer o Update na tela principal.
 
